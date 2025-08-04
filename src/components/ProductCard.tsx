@@ -1,6 +1,5 @@
 'use client';
 
-import Image from 'next/image';
 import type { Product } from '@/lib/types';
 import { useCart } from '@/contexts/CartContext';
 import { Button } from '@/components/ui/button';
@@ -34,20 +33,11 @@ export function ProductCard({ product }: ProductCardProps) {
 
   return (
     <Card className="flex flex-col overflow-hidden transition-shadow hover:shadow-lg">
-      <CardHeader className="p-0">
-        <div className="aspect-video relative">
-          <Image
-            src={product.image}
-            alt={product.name}
-            fill
-            className="object-cover"
-            data-ai-hint={product.hint}
-          />
-        </div>
-      </CardHeader>
-      <CardContent className="flex-grow p-4">
+      <CardHeader>
         <CardTitle className="text-lg font-headline mb-1">{product.name}</CardTitle>
         <CardDescription className="text-sm">{product.description}</CardDescription>
+      </CardHeader>
+      <CardContent className="flex-grow p-4 pt-0">
       </CardContent>
       <CardFooter className="flex justify-between items-center p-4 pt-0">
         <p className="text-xl font-bold text-primary">
