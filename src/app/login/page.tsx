@@ -1,4 +1,8 @@
+
+'use client';
+
 import Link from "next/link"
+import { useRouter } from 'next/navigation';
 
 import { Button } from "@/components/ui/button"
 import {
@@ -12,6 +16,13 @@ import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
 
 export default function LoginPage() {
+  const router = useRouter();
+
+  const handleLogin = (e: React.MouseEvent<HTMLButtonElement>) => {
+    e.preventDefault();
+    router.push('/');
+  };
+
   return (
     <div className="flex items-center justify-center min-h-[calc(100vh-4rem)]">
       <Card className="mx-auto max-w-sm">
@@ -44,7 +55,7 @@ export default function LoginPage() {
               </div>
               <Input id="password" type="password" required />
             </div>
-            <Button type="submit" className="w-full">
+            <Button type="submit" className="w-full" onClick={handleLogin}>
               Iniciar Sesión
             </Button>
             <Button variant="outline" className="w-full">
