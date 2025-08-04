@@ -5,19 +5,22 @@ import { suggestComplementaryProducts } from '@/ai/flows/suggest-complementary-p
 import type { SuggestComplementaryProductsOutput } from '@/ai/flows/suggest-complementary-products';
 import { Button } from './ui/button';
 import { Skeleton } from './ui/skeleton';
-import { PlusCircle, Sparkles } from 'lucide-react';
+import { PlusCircle, Sparkles, AlertTriangle } from 'lucide-react';
 import { useToast } from '@/hooks/use-toast';
 import { products } from '@/lib/products';
+import { Alert, AlertDescription, AlertTitle } from './ui/alert';
 
 export function SuggestedProducts() {
   const { cartItems, addItem } = useCart();
   const [suggestions, setSuggestions] = useState<SuggestComplementaryProductsOutput['suggestions']>([]);
   const [isLoading, setIsLoading] = useState(false);
+  const [error, setError] = useState<string | null>(null);
   const { toast } = useToast();
 
   useEffect(() => {
     if (cartItems.length > 0) {
       setIsLoading(true);
+      setError(null);
       const cartData = cartItems.map((item) => ({
         name: item.name,
         description: item.description,
@@ -27,7 +30,14 @@ export function SuggestedProducts() {
         .then((res) => {
           setSuggestions(res.suggestions);
         })
-        .catch(console.error)
+        .catch((err) => {
+          console.error(err);
+          if (err.message.includes('GEMINI_API_KEY')) {
+            setError('La clave de API de Gemini no está configurada. Las sugerencias de IA están deshabilitadas.');
+          } else {
+            setError('No se pudieron cargar las sugerencias.');
+          }
+        })
         .finally(() => {
           setIsLoading(false);
         });
@@ -73,10 +83,19 @@ export function SuggestedProducts() {
             </div>
           </div>
         ))}
-        {!isLoading && suggestions.length === 0 && (
+        {!isLoading && error && (
+          <Alert variant="destructive">
+            <AlertTriangle className="h-4 w-4" />
+            <AlertTitle>Error de Sugerencias</AlertTitle>
+            <AlertDescription>
+              {error}
+            </AlertDescription>
+          </Alert>
+        )}
+        {!isLoading && !error && suggestions.length === 0 && (
           <p className="text-sm text-muted-foreground">No hay sugerencias por ahora. ¡Sigue comprando!</p>
         )}
-        {!isLoading && suggestions.map((suggestion, index) => (
+        {!isLoading && !error && suggestions.map((suggestion, index) => (
           <div key={index} className="flex items-start gap-4">
             <div className="flex-1">
               <h5 className="font-semibold text-sm">{suggestion.name}</h5>
