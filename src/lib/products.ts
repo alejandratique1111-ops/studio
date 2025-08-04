@@ -7,7 +7,7 @@ export const products: Product[] = [
     description: 'Un potente limpiador a base de plantas para todas las superficies. Seguro para niños y mascotas.',
     price: 5.99,
     image: 'https://placehold.co/600x400.png',
-    hint: 'kitchen cleaner'
+    hint: 'cleaning spray'
   },
   {
     id: 2,
@@ -15,7 +15,7 @@ export const products: Product[] = [
     description: 'Fórmula sin rayas para ventanas y espejos impecables.',
     price: 4.50,
     image: 'https://placehold.co/600x400.png',
-    hint: 'window squeegee'
+    hint: 'window cleaner'
   },
   {
     id: 3,
@@ -23,7 +23,7 @@ export const products: Product[] = [
     description: 'Mata el 99.9% de los gérmenes y bacterias. Aroma a limón y lima.',
     price: 7.25,
     image: 'https://placehold.co/600x400.png',
-    hint: 'trash bags'
+    hint: 'disinfectant wipes'
   },
   {
     id: 4,
@@ -31,7 +31,7 @@ export const products: Product[] = [
     description: 'Restaura el brillo y protege los pisos de madera de rayones.',
     price: 12.00,
     image: 'https://placehold.co/600x400.png',
-    hint: 'microfiber mop'
+    hint: 'wood floor'
   },
   {
     id: 5,
@@ -39,7 +39,7 @@ export const products: Product[] = [
     description: 'Combate la escoria de jabón, el moho y los hongos con facilidad.',
     price: 6.50,
     image: 'https://placehold.co/600x400.png',
-    hint: 'scrub brush'
+    hint: 'bathroom cleaner'
   },
   {
     id: 6,
@@ -47,7 +47,7 @@ export const products: Product[] = [
     description: 'Deja una barrera protectora que resiste huellas dactilares y manchas.',
     price: 8.99,
     image: 'https://placehold.co/600x400.png',
-    hint: 'microfiber cloths'
+    hint: 'stainless steel'
   },
   {
     id: 7,
@@ -55,7 +55,7 @@ export const products: Product[] = [
     description: 'Ultra absorbentes y no abrasivos para todas las tareas de limpieza.',
     price: 15.50,
     image: 'https://placehold.co/600x400.png',
-    hint: 'cleaning caddy'
+    hint: 'microfiber cloths'
   },
   {
     id: 8,
@@ -63,6 +63,6 @@ export const products: Product[] = [
     description: 'Fuerte con las manchas, suave con las telas. Aroma a lino fresco.',
     price: 18.75,
     image: 'https://placehold.co/600x400.png',
-    hint: 'fabric softener'
+    hint: 'laundry detergent'
   },
 ];
