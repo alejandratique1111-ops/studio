@@ -25,7 +25,7 @@ export function Invoice() {
   useEffect(() => {
     setIsClient(true);
     setInvoiceNumber(`INV-${new Date().getTime().toString().slice(-6)}`);
-    setPurchaseDate(new Date().toLocaleDateString('en-US'));
+    setPurchaseDate(new Date().toLocaleDateString('es-ES'));
   }, []);
 
   const subtotal = totalPrice;
@@ -49,8 +49,8 @@ export function Invoice() {
   if (cartItems.length === 0) {
       return (
           <div className="text-center py-20">
-              <h2 className="text-2xl font-bold">Your Cart is Empty</h2>
-              <p className="text-muted-foreground">There is nothing to create an invoice for.</p>
+              <h2 className="text-2xl font-bold">Tu Carrito está Vacío</h2>
+              <p className="text-muted-foreground">No hay nada para crear una factura.</p>
           </div>
       )
   }
@@ -60,7 +60,7 @@ export function Invoice() {
       <div className="flex justify-end gap-2 mb-4 no-print">
         <Button onClick={handleFinalizePurchase}>
           <Printer className="mr-2 h-4 w-4" />
-          Finalize and Print Invoice
+          Finalizar e Imprimir Factura
         </Button>
       </div>
       <Card className="print-container">
@@ -74,22 +74,22 @@ export function Invoice() {
               123 Clean Street, Suite 100<br/>
               Sparkling City, SC 12345<br/>
               NIT: 900.123.456-7<br/>
-              Phone: (555) 555-5555
+              Teléfono: (555) 555-5555
             </p>
           </div>
           <div className="text-right">
-            <CardTitle className="text-3xl mb-1">Invoice</CardTitle>
-            <p className="text-sm"><strong>Invoice #:</strong> {invoiceNumber}</p>
-            <p className="text-sm"><strong>Date:</strong> {purchaseDate}</p>
+            <CardTitle className="text-3xl mb-1">Factura</CardTitle>
+            <p className="text-sm"><strong>Factura #:</strong> {invoiceNumber}</p>
+            <p className="text-sm"><strong>Fecha:</strong> {purchaseDate}</p>
           </div>
         </CardHeader>
         <CardContent className="p-6">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
             <div>
-              <h3 className="font-semibold mb-2">Bill To:</h3>
+              <h3 className="font-semibold mb-2">Facturar a:</h3>
               <div className="space-y-2 text-sm">
                 <div className="no-print flex items-center gap-2">
-                  <Label htmlFor="buyerName" className="w-16">Name:</Label>
+                  <Label htmlFor="buyerName" className="w-16">Nombre:</Label>
                   <Input id="buyerName" value={buyerName} onChange={e => setBuyerName(e.target.value)} />
                 </div>
                  <div className="no-print flex items-center gap-2">
@@ -97,7 +97,7 @@ export function Invoice() {
                   <Input id="buyerEmail" type="email" value={buyerEmail} onChange={e => setBuyerEmail(e.target.value)} />
                 </div>
                  <div className="no-print flex items-center gap-2">
-                  <Label htmlFor="buyerPhone" className="w-16">Phone:</Label>
+                  <Label htmlFor="buyerPhone" className="w-16">Teléfono:</Label>
                   <Input id="buyerPhone" value={buyerPhone} onChange={e => setBuyerPhone(e.target.value)} />
                 </div>
                 <div className="space-y-1 print-only">
@@ -112,9 +112,9 @@ export function Invoice() {
           <Table>
             <TableHeader>
               <TableRow>
-                <TableHead className="w-1/2">Product</TableHead>
-                <TableHead className="text-center">Quantity</TableHead>
-                <TableHead className="text-right">Unit Price</TableHead>
+                <TableHead className="w-1/2">Producto</TableHead>
+                <TableHead className="text-center">Cantidad</TableHead>
+                <TableHead className="text-right">Precio Unitario</TableHead>
                 <TableHead className="text-right">Subtotal</TableHead>
               </TableRow>
             </TableHeader>
@@ -138,14 +138,14 @@ export function Invoice() {
                     <TableCell className="text-right">${ivaAmount.toFixed(2)}</TableCell>
                 </TableRow>
                 <TableRow className="text-lg font-bold bg-muted/50">
-                    <TableCell colSpan={3} className="text-right">Total to Pay</TableCell>
+                    <TableCell colSpan={3} className="text-right">Total a Pagar</TableCell>
                     <TableCell className="text-right">${total.toFixed(2)}</TableCell>
                 </TableRow>
             </TableFooter>
           </Table>
           <Separator className="my-6" />
           <div className="text-center text-xs text-muted-foreground">
-            Thank you for your business!
+            ¡Gracias por su compra!
           </div>
         </CardContent>
       </Card>

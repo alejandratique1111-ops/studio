@@ -43,14 +43,14 @@ export function SuggestedProducts() {
     if (productToAdd) {
       addItem(productToAdd);
       toast({
-        title: 'Added to cart!',
-        description: `${productToAdd.name} was added to your cart.`,
+        title: '¡Agregado al carrito!',
+        description: `${productToAdd.name} fue agregado a tu carrito.`,
       });
     } else {
       toast({
         variant: 'destructive',
-        title: 'Oops!',
-        description: `Could not find "${name}" in our product catalog.`,
+        title: '¡Oops!',
+        description: `No se pudo encontrar "${name}" en nuestro catálogo de productos.`,
       });
     }
   };
@@ -61,7 +61,7 @@ export function SuggestedProducts() {
     <div className="p-6">
       <h4 className="font-semibold text-md mb-4 flex items-center gap-2">
         <Sparkles className="h-5 w-5 text-primary" />
-        You Might Also Like
+        También te podría gustar
       </h4>
       <div className="flex flex-col gap-4">
         {isLoading && Array.from({ length: 2 }).map((_, i) => (
@@ -74,7 +74,7 @@ export function SuggestedProducts() {
           </div>
         ))}
         {!isLoading && suggestions.length === 0 && (
-          <p className="text-sm text-muted-foreground">No suggestions right now. Keep shopping!</p>
+          <p className="text-sm text-muted-foreground">No hay sugerencias por ahora. ¡Sigue comprando!</p>
         )}
         {!isLoading && suggestions.map((suggestion, index) => (
           <div key={index} className="flex items-start gap-4">
@@ -84,7 +84,7 @@ export function SuggestedProducts() {
             </div>
             <Button size="sm" variant="ghost" className="text-primary hover:text-primary" onClick={() => handleAddSuggestion(suggestion.name)}>
               <PlusCircle className="mr-2 h-4 w-4" />
-              Add
+              Agregar
             </Button>
           </div>
         ))}

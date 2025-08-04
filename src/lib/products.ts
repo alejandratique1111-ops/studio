@@ -3,64 +3,64 @@ import type { Product } from './types';
 export const products: Product[] = [
   {
     id: 1,
-    name: 'Eco-Friendly All-Purpose Cleaner',
-    description: 'A powerful, plant-based cleaner for all surfaces. Safe for kids and pets.',
+    name: 'Limpiador Multiusos Ecológico',
+    description: 'Un potente limpiador a base de plantas para todas las superficies. Seguro para niños y mascotas.',
     price: 5.99,
     image: 'https://placehold.co/600x400.png',
     hint: 'kitchen cleaner'
   },
   {
     id: 2,
-    name: 'Glass & Mirror Cleaner',
-    description: 'Streak-free formula for sparkling clean windows and mirrors.',
+    name: 'Limpiador de Vidrios y Espejos',
+    description: 'Fórmula sin rayas para ventanas y espejos impecables.',
     price: 4.50,
     image: 'https://placehold.co/600x400.png',
     hint: 'window squeegee'
   },
   {
     id: 3,
-    name: 'Heavy-Duty Disinfectant Wipes',
-    description: 'Kills 99.9% of germs and bacteria. Lemon & lime scent.',
+    name: 'Toallitas Desinfectantes de Alta Resistencia',
+    description: 'Mata el 99.9% de los gérmenes y bacterias. Aroma a limón y lima.',
     price: 7.25,
     image: 'https://placehold.co/600x400.png',
     hint: 'trash bags'
   },
   {
     id: 4,
-    name: 'Hardwood Floor Polish',
-    description: 'Restores shine and protects wood floors from scratches.',
+    name: 'Cera para Pisos de Madera',
+    description: 'Restaura el brillo y protege los pisos de madera de rayones.',
     price: 12.00,
     image: 'https://placehold.co/600x400.png',
     hint: 'microfiber mop'
   },
   {
     id: 5,
-    name: 'Bathroom Grime Fighter',
-    description: 'Tackles soap scum, mold, and mildew with ease.',
+    name: 'Limpiador de Baño Anti-Suciedad',
+    description: 'Combate la escoria de jabón, el moho y los hongos con facilidad.',
     price: 6.50,
     image: 'https://placehold.co/600x400.png',
     hint: 'scrub brush'
   },
   {
     id: 6,
-    name: 'Stainless Steel Polish',
-    description: 'Leaves a protective barrier to resist fingerprints and smudges.',
+    name: 'Abrillantador de Acero Inoxidable',
+    description: 'Deja una barrera protectora que resiste huellas dactilares y manchas.',
     price: 8.99,
     image: 'https://placehold.co/600x400.png',
     hint: 'microfiber cloths'
   },
   {
     id: 7,
-    name: 'Microfiber Cloths (Pack of 12)',
-    description: 'Ultra-absorbent and non-abrasive for all cleaning tasks.',
+    name: 'Paños de Microfibra (Paquete de 12)',
+    description: 'Ultra absorbentes y no abrasivos para todas las tareas de limpieza.',
     price: 15.50,
     image: 'https://placehold.co/600x400.png',
     hint: 'cleaning caddy'
   },
   {
     id: 8,
-    name: 'Concentrated Laundry Detergent',
-    description: 'Tough on stains, gentle on fabrics. Fresh linen scent.',
+    name: 'Detergente de Ropa Concentrado',
+    description: 'Fuerte con las manchas, suave con las telas. Aroma a lino fresco.',
     price: 18.75,
     image: 'https://placehold.co/600x400.png',
     hint: 'fabric softener'

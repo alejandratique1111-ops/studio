@@ -25,10 +25,10 @@ export function Header() {
         <div className="flex flex-1 items-center justify-end space-x-4">
           <nav className="flex items-center space-x-2">
             <Button variant="ghost" asChild>
-              <Link href="/login">Login</Link>
+              <Link href="/login">Iniciar Sesión</Link>
             </Button>
             <Button asChild>
-              <Link href="/register">Register</Link>
+              <Link href="/register">Regístrate</Link>
             </Button>
             <Sheet>
               <SheetTrigger asChild>
@@ -39,7 +39,7 @@ export function Header() {
                       {totalItems}
                     </span>
                   )}
-                  <span className="sr-only">Open shopping cart</span>
+                  <span className="sr-only">Abrir carrito de compras</span>
                 </Button>
               </SheetTrigger>
               <ShoppingCartSheet />

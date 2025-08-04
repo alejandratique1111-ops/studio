@@ -22,7 +22,7 @@ export function ShoppingCart() {
   return (
     <SheetContent className="flex w-full flex-col pr-0 sm:max-w-lg">
       <SheetHeader className="px-6">
-        <SheetTitle>Shopping Cart ({totalItems})</SheetTitle>
+        <SheetTitle>Carrito de Compras ({totalItems})</SheetTitle>
       </SheetHeader>
       <Separator />
       {totalItems > 0 ? (
@@ -86,11 +86,11 @@ export function ShoppingCart() {
                 <span>${totalPrice.toFixed(2)}</span>
               </div>
               <p className="text-xs text-muted-foreground">
-                Taxes and shipping calculated at checkout.
+                Impuestos y envío calculados al finalizar la compra.
               </p>
               <SheetClose asChild>
                   <Button asChild className="w-full">
-                      <Link href="/invoice">Proceed to Checkout</Link>
+                      <Link href="/invoice">Proceder al Pago</Link>
                   </Button>
               </SheetClose>
             </div>
@@ -101,9 +101,9 @@ export function ShoppingCart() {
           <div className="rounded-full border-4 border-dashed border-muted p-8">
             <ShoppingCart className="h-16 w-16 text-muted" />
           </div>
-          <h2 className="text-xl font-semibold">Your cart is empty</h2>
+          <h2 className="text-xl font-semibold">Tu carrito está vacío</h2>
           <p className="text-muted-foreground">
-            Add some products to get started!
+            ¡Agrega algunos productos para comenzar!
           </p>
         </div>
       )}

@@ -26,8 +26,8 @@ export function ProductCard({ product }: ProductCardProps) {
   const handleAddToCart = () => {
     addItem(product);
     toast({
-      title: 'Added to cart',
-      description: `${product.name} has been added to your cart.`,
+      title: 'Agregado al carrito',
+      description: `${product.name} ha sido agregado a tu carrito.`,
     });
   };
 
@@ -52,9 +52,9 @@ export function ProductCard({ product }: ProductCardProps) {
         <p className="text-xl font-bold text-primary">
           ${product.price.toFixed(2)}
         </p>
-        <Button onClick={handleAddToCart} aria-label={`Add ${product.name} to cart`}>
+        <Button onClick={handleAddToCart} aria-label={`Agregar ${product.name} al carrito`}>
           <ShoppingCart className="mr-2 h-4 w-4" />
-          Add to Cart
+          Agregar al Carrito
         </Button>
       </CardFooter>
     </Card>

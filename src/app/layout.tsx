@@ -6,7 +6,7 @@ import { Header } from '@/components/Header';
 
 export const metadata: Metadata = {
   title: 'CleanCart Express',
-  description: 'Your one-stop shop for cleaning supplies.',
+  description: 'Tu tienda única de artículos de limpieza.',
 };
 
 export default function RootLayout({
@@ -15,7 +15,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="es">
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link
