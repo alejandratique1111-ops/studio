@@ -14,6 +14,7 @@ import {
 } from '@/components/ui/card';
 import { ShoppingCart } from 'lucide-react';
 import { useToast } from '@/hooks/use-toast';
+import { formatPrice } from '@/lib/utils';
 
 interface ProductCardProps {
   product: Product;
@@ -50,7 +51,7 @@ export function ProductCard({ product }: ProductCardProps) {
       </CardContent>
       <CardFooter className="flex justify-between items-center p-4 pt-0">
         <p className="text-xl font-bold text-primary">
-          ${product.price.toFixed(2)}
+          ${formatPrice(product.price)}
         </p>
         <Button onClick={handleAddToCart} aria-label={`Agregar ${product.name} al carrito`}>
           <ShoppingCart className="mr-2 h-4 w-4" />

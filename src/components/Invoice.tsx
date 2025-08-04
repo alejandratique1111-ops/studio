@@ -9,6 +9,7 @@ import { Printer, SprayCan } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { Label } from './ui/label';
 import { Input } from './ui/input';
+import { formatPrice } from '@/lib/utils';
 
 const IVA_RATE = 0.19; // 19%
 
@@ -123,23 +124,23 @@ export function Invoice() {
                 <TableRow key={item.id}>
                   <TableCell className="font-medium">{item.name}</TableCell>
                   <TableCell className="text-center">{item.quantity}</TableCell>
-                  <TableCell className="text-right">${item.price.toFixed(2)}</TableCell>
-                  <TableCell className="text-right">${(item.price * item.quantity).toFixed(2)}</TableCell>
+                  <TableCell className="text-right">${formatPrice(item.price)}</TableCell>
+                  <TableCell className="text-right">${formatPrice(item.price * item.quantity)}</TableCell>
                 </TableRow>
               ))}
             </TableBody>
             <TableFooter>
                 <TableRow>
                     <TableCell colSpan={3} className="text-right font-medium">Subtotal</TableCell>
-                    <TableCell className="text-right font-medium">${subtotal.toFixed(2)}</TableCell>
+                    <TableCell className="text-right font-medium">${formatPrice(subtotal)}</TableCell>
                 </TableRow>
                 <TableRow>
                     <TableCell colSpan={3} className="text-right">IVA ({(IVA_RATE * 100).toFixed(0)}%)</TableCell>
-                    <TableCell className="text-right">${ivaAmount.toFixed(2)}</TableCell>
+                    <TableCell className="text-right">${formatPrice(ivaAmount)}</TableCell>
                 </TableRow>
                 <TableRow className="text-lg font-bold bg-muted/50">
                     <TableCell colSpan={3} className="text-right">Total a Pagar</TableCell>
-                    <TableCell className="text-right">${total.toFixed(2)}</TableCell>
+                    <TableCell className="text-right">${formatPrice(total)}</TableCell>
                 </TableRow>
             </TableFooter>
           </Table>

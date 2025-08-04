@@ -21,6 +21,7 @@ import {
 import { Separator } from '@/components/ui/separator';
 import { ScrollArea } from '@/components/ui/scroll-area';
 import { SuggestedProducts } from './SuggestedProducts';
+import { formatPrice } from '@/lib/utils';
 
 export function ShoppingCart() {
   const { cartItems, removeItem, updateQuantity, totalItems, totalPrice } =
@@ -49,7 +50,7 @@ export function ShoppingCart() {
                   <div className="flex-1">
                     <h3 className="font-semibold">{item.name}</h3>
                     <p className="text-sm text-muted-foreground">
-                      ${item.price.toFixed(2)}
+                      ${formatPrice(item.price)}
                     </p>
                     <div className="mt-2 flex items-center gap-2">
                       <Button
@@ -94,7 +95,7 @@ export function ShoppingCart() {
             <div className="flex w-full flex-col gap-4">
               <div className="flex justify-between text-lg font-semibold">
                 <span>Subtotal</span>
-                <span>${totalPrice.toFixed(2)}</span>
+                <span>${formatPrice(totalPrice)}</span>
               </div>
               <p className="text-xs text-muted-foreground">
                 Impuestos y envío calculados al finalizar la compra.

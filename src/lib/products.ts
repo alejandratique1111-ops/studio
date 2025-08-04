@@ -5,7 +5,7 @@ export const products: Product[] = [
     id: 1,
     name: 'Limpiador Multiusos Ecológico',
     description: 'Un potente limpiador a base de plantas para todas las superficies. Seguro para niños y mascotas.',
-    price: 5.99,
+    price: 23999,
     image: 'https://placehold.co/600x400.png',
     hint: 'cleaning spray'
   },
@@ -13,7 +13,7 @@ export const products: Product[] = [
     id: 2,
     name: 'Limpiador de Vidrios y Espejos',
     description: 'Fórmula sin rayas para ventanas y espejos impecables.',
-    price: 4.50,
+    price: 18000,
     image: 'https://placehold.co/600x400.png',
     hint: 'window cleaner'
   },
@@ -21,7 +21,7 @@ export const products: Product[] = [
     id: 3,
     name: 'Toallitas Desinfectantes de Alta Resistencia',
     description: 'Mata el 99.9% de los gérmenes y bacterias. Aroma a limón y lima.',
-    price: 7.25,
+    price: 29000,
     image: 'https://placehold.co/600x400.png',
     hint: 'disinfectant wipes'
   },
@@ -29,7 +29,7 @@ export const products: Product[] = [
     id: 4,
     name: 'Cera para Pisos de Madera',
     description: 'Restaura el brillo y protege los pisos de madera de rayones.',
-    price: 12.00,
+    price: 48000,
     image: 'https://placehold.co/600x400.png',
     hint: 'wood floor'
   },
@@ -37,7 +37,7 @@ export const products: Product[] = [
     id: 5,
     name: 'Limpiador de Baño Anti-Suciedad',
     description: 'Combate la escoria de jabón, el moho y los hongos con facilidad.',
-    price: 6.50,
+    price: 26000,
     image: 'https://placehold.co/600x400.png',
     hint: 'bathroom cleaner'
   },
@@ -45,7 +45,7 @@ export const products: Product[] = [
     id: 6,
     name: 'Abrillantador de Acero Inoxidable',
     description: 'Deja una barrera protectora que resiste huellas dactilares y manchas.',
-    price: 8.99,
+    price: 35999,
     image: 'https://placehold.co/600x400.png',
     hint: 'stainless steel'
   },
@@ -53,7 +53,7 @@ export const products: Product[] = [
     id: 7,
     name: 'Paños de Microfibra (Paquete de 12)',
     description: 'Ultra absorbentes y no abrasivos para todas las tareas de limpieza.',
-    price: 15.50,
+    price: 62000,
     image: 'https://placehold.co/600x400.png',
     hint: 'microfiber cloths'
   },
@@ -61,7 +61,7 @@ export const products: Product[] = [
     id: 8,
     name: 'Detergente de Ropa Concentrado',
     description: 'Fuerte con las manchas, suave con las telas. Aroma a lino fresco.',
-    price: 18.75,
+    price: 75000,
     image: 'https://placehold.co/600x400.png',
     hint: 'laundry detergent'
   },
