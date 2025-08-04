@@ -2,7 +2,13 @@
 
 import Image from 'next/image';
 import Link from 'next/link';
-import { Minus, Plus, Trash2, X } from 'lucide-react';
+import {
+  Minus,
+  Plus,
+  Trash2,
+  X,
+  ShoppingCart as ShoppingCartIcon,
+} from 'lucide-react';
 import { useCart } from '@/contexts/CartContext';
 import { Button } from '@/components/ui/button';
 import {
@@ -17,7 +23,8 @@ import { ScrollArea } from '@/components/ui/scroll-area';
 import { SuggestedProducts } from './SuggestedProducts';
 
 export function ShoppingCart() {
-  const { cartItems, removeItem, updateQuantity, totalItems, totalPrice } = useCart();
+  const { cartItems, removeItem, updateQuantity, totalItems, totalPrice } =
+    useCart();
 
   return (
     <SheetContent className="flex w-full flex-col pr-0 sm:max-w-lg">
@@ -49,7 +56,9 @@ export function ShoppingCart() {
                         variant="outline"
                         size="icon"
                         className="h-7 w-7"
-                        onClick={() => updateQuantity(item.id, item.quantity - 1)}
+                        onClick={() =>
+                          updateQuantity(item.id, item.quantity - 1)
+                        }
                       >
                         <Minus className="h-4 w-4" />
                       </Button>
@@ -58,7 +67,9 @@ export function ShoppingCart() {
                         variant="outline"
                         size="icon"
                         className="h-7 w-7"
-                        onClick={() => updateQuantity(item.id, item.quantity + 1)}
+                        onClick={() =>
+                          updateQuantity(item.id, item.quantity + 1)
+                        }
                       >
                         <Plus className="h-4 w-4" />
                       </Button>
@@ -78,7 +89,7 @@ export function ShoppingCart() {
             <Separator />
             <SuggestedProducts />
           </ScrollArea>
-          
+
           <SheetFooter className="bg-secondary/50 p-6">
             <div className="flex w-full flex-col gap-4">
               <div className="flex justify-between text-lg font-semibold">
@@ -89,9 +100,9 @@ export function ShoppingCart() {
                 Impuestos y envío calculados al finalizar la compra.
               </p>
               <SheetClose asChild>
-                  <Button asChild className="w-full">
-                      <Link href="/invoice">Proceder al Pago</Link>
-                  </Button>
+                <Button asChild className="w-full">
+                  <Link href="/invoice">Proceder al Pago</Link>
+                </Button>
               </SheetClose>
             </div>
           </SheetFooter>
@@ -99,7 +110,7 @@ export function ShoppingCart() {
       ) : (
         <div className="flex flex-1 flex-col items-center justify-center gap-4 text-center">
           <div className="rounded-full border-4 border-dashed border-muted p-8">
-            <ShoppingCart className="h-16 w-16 text-muted" />
+            <ShoppingCartIcon className="h-16 w-16 text-muted" />
           </div>
           <h2 className="text-xl font-semibold">Tu carrito está vacío</h2>
           <p className="text-muted-foreground">
