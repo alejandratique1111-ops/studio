@@ -20,7 +20,6 @@ import {
 } from '@/components/ui/sheet';
 import { Separator } from '@/components/ui/separator';
 import { ScrollArea } from '@/components/ui/scroll-area';
-import { SuggestedProducts } from './SuggestedProducts';
 import { formatPrice } from '@/lib/utils';
 
 export function ShoppingCart() {
@@ -88,7 +87,6 @@ export function ShoppingCart() {
               ))}
             </div>
             <Separator />
-            <SuggestedProducts />
           </ScrollArea>
 
           <SheetFooter className="bg-secondary/50 p-6">
